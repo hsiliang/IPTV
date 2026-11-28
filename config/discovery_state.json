@@ -19,6 +19,11 @@
   "reason": "頻道數過少(0)",
   "status": "rejected"
  },
+ "Emrodev/IPVIO-Stream": {
+  "checked_at": "2026-11-28T23:31:46.041340+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
+  "status": "rejected"
+ },
  "Guovin/iptv-api": {
   "checked_at": "2026-09-27T16:50:12.889057+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
@@ -26,6 +31,11 @@
  },
  "HaNoiIPTV/HaNoiIPTV.m3u": {
   "checked_at": "2026-09-28T05:34:05.445453+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
+  "status": "rejected"
+ },
+ "HerbertHe/iptv-sources": {
+  "checked_at": "2026-11-28T23:31:45.930103+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
@@ -141,6 +151,11 @@
   "reason": "頻道數過少(0)",
   "status": "rejected"
  },
+ "dearbulut/iptv": {
+  "checked_at": "2026-11-28T23:31:47.181832+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
+  "status": "rejected"
+ },
  "dhasap/dhanytv": {
   "checked_at": "2026-09-28T03:15:13.614271+00:00",
   "reason": "中文頻道比例過低(0%)",
@@ -173,6 +188,11 @@
   "reason": "中文頻道比例過低(0%)",
   "status": "rejected"
  },
+ "iptv-ch/iptv-ch.github.io": {
+  "checked_at": "2026-11-28T23:31:46.805486+00:00",
+  "reason": "看起來不是真正的頻道清單(只有 0/79 條像網址,可能是名稱對照表之類的檔案)",
+  "status": "rejected"
+ },
  "jia070310/4K-IPTV-M3U": {
   "checked_at": "2026-09-27T21:00:11.370176+00:00",
   "reason": "頻道數過少(0)",
@@ -183,6 +203,16 @@
   "file": "https://raw.githubusercontent.com/jia070310/lemonTV/main/iptv-fe.m3u",
   "reason": "該 repo 擁有穩定的 star 數且頻道內容以高比例的中文官媒及主流頻道為主，適合納入自動抓取來源。",
   "status": "accepted"
+ },
+ "joaosavi/nexotv": {
+  "checked_at": "2026-11-28T23:31:46.979297+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
+  "status": "rejected"
+ },
+ "kele551/LiveIPTV": {
+  "checked_at": "2026-11-28T23:31:47.522022+00:00",
+  "reason": "頻道數過少(0)",
+  "status": "rejected"
  },
  "kimwang1978/collect-txt": {
   "checked_at": "2026-09-28T03:15:10.473239+00:00",
