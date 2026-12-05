@@ -240,6 +240,11 @@
   "reason": "中文頻道比例過低(0%)",
   "status": "rejected"
  },
+ "ohmybahgosh/TiviBro": {
+  "checked_at": "2026-12-05T23:56:20.976045+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
+  "status": "rejected"
+ },
  "ouomj/my-iptv": {
   "checked_at": "2026-09-27T21:00:10.962691+00:00",
   "reason": "頻道數過少(1)",
