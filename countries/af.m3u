@@ -1,0 +1,4 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/hsiliang/IPTV/release/epg.xml.gz" url-tvg="https://raw.githubusercontent.com/hsiliang/IPTV/release/epg.xml.gz"
+# Updated: 2026-12-05 23:37:13 +0800
+#EXTINF:-1 tvg-id="MaawjTV.af" tvg-name="Maawj TV" tvg-logo="https://maawj.tv/wp-content/uploads/2025/03/favicon.png" tvg-country="AF" group-title="🇦🇫 Afghanistan",Maawj TV
+https://maawjhls.wns.live/hls/stream.m3u8
