@@ -1,0 +1,4 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/hsiliang/IPTV/release/epg.xml.gz" url-tvg="https://raw.githubusercontent.com/hsiliang/IPTV/release/epg.xml.gz"
+# Updated: 2026-12-12 13:13:49 +0800
+#EXTINF:-1 tvg-id="CineLatino.mx" tvg-name="CineLatino" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-country="MX" group-title="🇲🇽 Mexico",CineLatino
+http://168.196.127.137:6001/play/a08o/index.m3u8
