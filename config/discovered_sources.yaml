@@ -1,7 +1,6 @@
 # 由 .github/workflows/discover-sources.yml 每週自動探索產生
 # 結果會開 Pull Request,人工核准合併後才會被正式抓取(main.py 啟動時自動併入 sources)
 # 底線開頭欄位(_repo/_stars/_checked_at/_reason)僅供人工參考,程式讀取時會忽略
-# (本檔案也會被 iptv/health.py 自動剔除持續失效的項目)
 
 sources:
 - url: https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8
@@ -16,3 +15,15 @@ sources:
   _stars: 710
   _checked_at: '2026-09-27'
   _reason: 該倉庫穩定更新且包含完整的中文地方台與衛視頻道，適合納入自動抓取來源。
+- url: https://raw.githubusercontent.com/skddyj/iptv/main/IPTV.m3u
+  group: 自動探索補充
+  _repo: skddyj/iptv
+  _stars: 426
+  _checked_at: '2026-12-13'
+  _reason: 該倉庫包含完整的央視頻道直播源且中文比例高，適合自動抓取。
+- url: https://raw.githubusercontent.com/sumingyd/Telecom-Shandong-IPTV-List/main/Mobile-Shandong-taian.m3u
+  group: 自動探索補充
+  _repo: sumingyd/Telecom-Shandong-IPTV-List
+  _stars: 369
+  _checked_at: '2026-12-13'
+  _reason: 該來源 star 數充足且持續更新，中文頻道比例高達 93%，頻道內容涵蓋完整的央視頻道，適合作為山東地區 IPTV 的自動抓取來源。
