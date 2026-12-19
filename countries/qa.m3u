@@ -1,0 +1,6 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/hsiliang/IPTV/release/epg.xml.gz" url-tvg="https://raw.githubusercontent.com/hsiliang/IPTV/release/epg.xml.gz"
+# Updated: 2026-12-19 19:37:26 +0800
+#EXTINF:-1 tvg-id="" tvg-name="半島新聞" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8A%E5%B2%9B%E6%96%B0%E9%97%BB.png" tvg-country="QA" group-title="🇶🇦 Qatar",半島新聞
+http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
+#EXTINF:-1 tvg-id="" tvg-name="半島新聞" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%8D%8A%E5%B2%9B%E6%96%B0%E9%97%BB.png" tvg-country="QA" group-title="🇶🇦 Qatar",半島新聞
+http://live-hls-web-aja.getaj.net/AJA/02.m3u8
