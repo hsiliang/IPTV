@@ -100,6 +100,11 @@
   "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
+ "Zaman-Topu/Ip-tv-Collection": {
+  "checked_at": "2026-12-19T21:05:53.788156+00:00",
+  "reason": "中文頻道比例過低(0%)",
+  "status": "rejected"
+ },
  "Zhou-Li-Bin/Tvbox-QingNing": {
   "checked_at": "2026-10-17T20:25:09.804551+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
@@ -154,6 +159,11 @@
  "byte-capsule/FanCode-Hls-Fetcher": {
   "checked_at": "2026-10-03T20:54:34.150542+00:00",
   "reason": "頻道數過少(0)",
+  "status": "rejected"
+ },
+ "cicivi/jsyd-iptv": {
+  "checked_at": "2026-12-19T21:05:53.948294+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
  "cs3306/IPTV-Sources": {
@@ -253,6 +263,11 @@
  "ngrch/iptv": {
   "checked_at": "2026-10-03T20:54:35.873495+00:00",
   "reason": "中文頻道比例過低(0%)",
+  "status": "rejected"
+ },
+ "ohmybahgosh/TiviBro": {
+  "checked_at": "2026-12-19T21:05:51.097299+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
  "ouomj/my-iptv": {
