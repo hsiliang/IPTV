@@ -1,6 +1,6 @@
 {
  "4gray/iptvnator": {
-  "checked_at": "2026-09-27T16:50:12.997239+00:00",
+  "checked_at": "2026-12-26T21:37:06.826002+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
@@ -10,9 +10,10 @@
   "status": "rejected"
  },
  "CCSH/IPTV": {
-  "checked_at": "2026-09-27T16:50:15.824504+00:00",
-  "reason": "頻道抽樣全數重複且過度集中於單一頻道，品質不穩定且缺乏多樣性。",
-  "status": "rejected"
+  "checked_at": "2026-12-26T21:37:07.215257+00:00",
+  "file": "https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt",
+  "reason": "規則篩選通過(Gemini 呼叫失敗: ClientResponseError)",
+  "status": "accepted"
  },
  "Cyogenus/XTREME-IPTV-PLAYER-by-MY-1": {
   "checked_at": "2026-09-28T03:15:13.020893+00:00",
@@ -60,7 +61,7 @@
   "status": "rejected"
  },
  "LITUATUI/M3UPT": {
-  "checked_at": "2026-09-27T16:50:15.485372+00:00",
+  "checked_at": "2026-12-26T21:37:06.980824+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
@@ -96,7 +97,7 @@
   "status": "rejected"
  },
  "TNT-Likely/xplayer": {
-  "checked_at": "2026-09-27T21:00:35.941456+00:00",
+  "checked_at": "2026-12-26T21:37:08.165288+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
@@ -182,7 +183,7 @@
   "status": "rejected"
  },
  "doms9/iptv": {
-  "checked_at": "2026-09-27T21:00:11.514589+00:00",
+  "checked_at": "2026-12-26T21:37:08.004378+00:00",
   "reason": "找不到符合格式的頻道清單檔案",
   "status": "rejected"
  },
@@ -196,6 +197,11 @@
   "file": "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV1_ALL.m3u8",
   "reason": "該 repo 的 star 數高、近期有更新，且頻道名稱中文比例達 100% 且抽樣內容為合適的中文電視台直播源。",
   "status": "accepted"
+ },
+ "imDazui/Tvlist-awesome-m3u-m3u8": {
+  "checked_at": "2026-12-26T21:37:06.169838+00:00",
+  "reason": "找不到符合格式的頻道清單檔案",
+  "status": "rejected"
  },
  "ioptu/IPTV.txt2m3u.player": {
   "checked_at": "2026-09-28T05:34:36.450687+00:00",
