@@ -10,9 +10,3 @@ sources:
   _stars: 2064
   _checked_at: '2026-09-27'
   _reason: 該 repo 的 star 數高、近期有更新，且頻道名稱中文比例達 100% 且抽樣內容為合適的中文電視台直播源。
-- url: https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u
-  group: 自動探索補充
-  _repo: zwc456baby/iptv_alive
-  _stars: 710
-  _checked_at: '2026-09-27'
-  _reason: 該倉庫穩定更新且包含完整的中文地方台與衛視頻道，適合納入自動抓取來源。
